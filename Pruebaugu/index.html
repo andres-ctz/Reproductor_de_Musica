@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproductor de musica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Biblioteca</a></li>
+            <li><a href="#">Explorar</a></li>
+            <li>
+
+                <label for="busqueda">Buscar:</label>
+                <input type="text" id="busqueda" name="busqueda" placeholder="Buscar música...">
+            </li>
+            <li><a href="#">Listas de reproducción</a></li>
+            <li><a href="#">Configuración</a></li>
+        </ul>
+    </nav>
+    <header>
+        <div>
+            <h1>Reproductor de música</h1>
+        </div> 
+    </header>
+    <section>
+        <div>
+            <h2>Sección de hoy</h2>
+            <div>
+                <ul>
+                    <li>
+                        <span><a href="subpaginas/cancion1.html">
+                            <img src="/canciones/Te, limon y miel - Santi smuk.jpg" alt="imagen de la canción" width="50px" height="50px"><br>
+                            Te, Limon y Miel - Santi Smuk</a>
+                        </span>
+                    </li>
+                    <li>
+                        <span><a href="subpaginas/cancion2.html">
+                            <img src="/canciones/Vangan - En Reparaciones.jpg" alt="imagen de la canción" width="50px" height="50px"><br>
+                            En Reparaciones - Vangan</a>
+                        </span>
+                    </li>
+                    <li>
+                        <span><a href="subpaginas/cancion3.html">
+                            <img src="/canciones/he pensado en llamarte - Rsel.jpg" alt="imagen de la canción" width="50px" height="50px"><br>
+                            He pensado en llamarte - Rsel</a>
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div>
+            <h2>Basado en tus gustos</h2>
+            <div>
+                <ul>
+                    <li>
+                        <span><a href="subpaginas/cancion4.html">
+                            <img src="/canciones/sin medias tintas - aurozys.jpg" alt="imagen de la canción" width="50px" height="50px"><br>
+                            Sin medias tintas - Aurozys</a>
+                        </span>
+                    </li>
+                    <li>
+                        <span><a href="subpaginas/cancion5.html">
+                            <img src="/canciones/William - Sol.jpg" alt="imagen de la canción" width="50px" height="50px"><br>
+                            Sol - William</a>
+                        </span>
+                    </li>
+                    <li>
+                        <span><a href="subpaginas/cancion6.html">
+                            <img src="/canciones/Cuando quieres - sinvoz.jpg" alt="imagen de la canción" width="50px" height="50px"><br>
+                            Cuando quieres - SinVoz</a>
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <aside>
+        <h2>Próximas características</h2>
+        <div>
+            <ul>
+                <li><a href="ruta/a/caracteristica1.mp3">Integración con servicios de streaming</a></li>
+                <li><a href="ruta/a/caracteristica2.mp3">Ecualizador personalizado</a></li>
+                <li><a href="ruta/a/caracteristica3.mp3">Soporte para podcasts</a></li>
+            </ul>
+        </div>
+    </aside>
+    <audio id="musica" controls>
+        <source src="ruta/a/tu/musica.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+</body>
+</html>

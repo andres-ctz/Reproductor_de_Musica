@@ -1,0 +1,158 @@
+body{
+    font-family: Arial, sans-serif;
+
+    background-image:
+    linear-gradient(rgba(0, 0, 0, 0.822), rgba(0, 0, 0, 0.6)),
+    url("depositphotos_68575895-stock-photo-original-gradient-texture-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #ffffff;
+}
+
+
+section, aside, header, nav{
+    backdrop-filter: blur(10px);
+    background: rgba(30, 30, 30, 0.6);
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(20, 214, 3, 0.2);
+    margin: 20px;
+    padding: 20px;
+}
+
+/* 🔹 NAV */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #14d603;
+}
+
+
+nav input{
+    background: rgba(0,0,0,0.5);
+    border: none;
+    padding: 5px 10px;
+    border-radius: 10px;
+    color: #14d603;
+}
+
+
+header{
+    text-align: center;
+}
+
+header h1{
+    color: #14d603;
+    text-shadow: 0 0 10px #14d603;
+}
+
+
+section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+section{
+    width: 65%;
+    float: left;
+    margin: 20px;
+}
+
+section span{
+    font-size: 18px;
+    color: #14d603;
+    text-shadow: 0 0 10px #14d603;
+}
+section span:hover{
+    text-shadow: 0 0 20px #14d603;
+}
+
+section div, aside div{
+    background: rgba(0,0,0,0.4);
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+section div:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 10px rgba(20, 214, 3, 0.5);
+}
+
+section, header, nav{
+    margin-right: 320px; 
+}
+
+ul{
+    padding: 0;
+}
+
+li{
+    list-style: none;
+    margin: 10px 0;
+}
+
+li a{
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+li a:hover{
+    color: #14d603;
+}
+aside{
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 300px;
+    height: 80%; 
+    backdrop-filter: blur(10px);
+    background: rgba(30, 30, 30, 0.7);
+    padding: 20px;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.5);
+}
+aside h2{
+    color: #14d603;
+    text-shadow: 0 0 10px #14d603;
+    margin-bottom: 20px;
+}
+aside div{
+    position: relative;
+    top: 0;
+    right: 0;
+    height: 83%;
+}
+
+
+audio{
+    position:relative;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70%;
+    max-width: 600px;
+    border-radius: 15px;
+    padding: 10px;
+    background: rgba(30,30,30,0.8);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 15px rgba(20, 214, 3, 0.4);
+}
